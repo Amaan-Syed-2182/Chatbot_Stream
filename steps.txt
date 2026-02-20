@@ -32,3 +32,18 @@ git commit -m "first commit"
 git branch -M main
 git remote add origin https://github.com/Amaan-Syed-2182/Chatbot_Stream.git
 git push -u origin main
+
+step-8 : Deploy your chatbot on AWS
+
+a. We will Create EC2 Instance.
+b. We will Open Command line Interface And Execute:
+    sudo apt-get update
+    
+    sudo apt-get install docker.io -y
+
+    sudo usermod -aG docker $USER && newgrp docker
+
+c. Now we will Clone oue Github Repository
+
+    git clone https://github.com/Amaan-Syed-2182/Chatbot_Stream.git
+    
