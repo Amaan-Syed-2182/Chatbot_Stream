@@ -46,4 +46,11 @@ b. We will Open Command line Interface And Execute:
 c. Now we will Clone oue Github Repository
 
     git clone https://github.com/Amaan-Syed-2182/Chatbot_Stream.git
+
+d. We will Create the Docker Image
+    
+    docker build -t <docker_image_name> .
+
+    docker run -d -p 8501:8501 --env-file .env query_bot_app:latest
+
     
